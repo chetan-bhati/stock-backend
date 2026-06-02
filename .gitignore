@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments and databases
+.env
+.venv
+env/
+venv/
+*.db
+*.db-journal
+*.sqlite
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
